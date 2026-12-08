@@ -1,0 +1,21 @@
+{
+  "indexVersion": 1,
+  "generatedAt": "2026-12-08T00:36:27.715Z",
+  "addons": [
+    {
+      "id": "lembretes",
+      "name": "Lembretes",
+      "version": "1.0.0",
+      "description": "Avisos com hora marcada: ovo chocando, evento começando, energia cheia. O aviso chega mesmo com o app na bandeja.",
+      "author": "Multitelas",
+      "permissions": [
+        "notifications"
+      ],
+      "network": [],
+      "iconDataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZkMzRkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmY3YTM1Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjM0IiByPSIxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWEwZjAwIiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNMzIgMjR2MTFsNyA1IiBmaWxsPSJub25lIiBzdHJva2U9IiMxYTBmMDAiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE0IDE2bDctNU01MCAxNmwtNy01IiBzdHJva2U9IiMxYTBmMDAiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+Cg==",
+      "url": "lembretes-1.0.0.pfaddon",
+      "sha256": "c48454d759b04d530e0880f27ba43429394cc38405d16589dd82a07d83a5d250",
+      "size": 4726
+    }
+  ]
+}
