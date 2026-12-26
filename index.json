@@ -1,6 +1,6 @@
 {
   "indexVersion": 1,
-  "generatedAt": "2026-12-08T00:36:27.715Z",
+  "generatedAt": "2026-12-26T21:06:19.101Z",
   "addons": [
     {
       "id": "lembretes",
@@ -16,6 +16,22 @@
       "url": "lembretes-1.0.0.pfaddon",
       "sha256": "c48454d759b04d530e0880f27ba43429394cc38405d16589dd82a07d83a5d250",
       "size": 4726
+    },
+    {
+      "id": "vigia",
+      "name": "Vigia de contas",
+      "version": "1.0.0",
+      "description": "Avisa quando uma conta cai, trava, para de carregar ou fica sem internet, mesmo com o app na bandeja.",
+      "author": "Multitelas",
+      "permissions": [
+        "panels:read",
+        "notifications"
+      ],
+      "network": [],
+      "iconDataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNWVlN2M0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMWY5ZDhhIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNOCAzMnM5LTE1IDI0LTE1IDI0IDE1IDI0IDE1LTkgMTUtMjQgMTVTOCAzMiA4IDMyeiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDQyMDFiIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSI3IiBmaWxsPSIjMDQyMDFiIi8+PC9zdmc+Cg==",
+      "url": "vigia-1.0.0.pfaddon",
+      "sha256": "a129e8f4b79498512220f3c07812a8c423eab22e187e391076b0e4c9e4f8442f",
+      "size": 8362
     }
   ]
 }
